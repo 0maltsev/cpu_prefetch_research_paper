@@ -79,3 +79,11 @@ Locations refer to records in `CORPUS_INDEX.md`; external IDs E01–E08 are defi
 ## Scope boundary
 
 Stage A does not evaluate a new general-purpose FIFO, wait-free deadline guarantees, arbitrary payloads, MPMC scaling, or programmable research prefetchers. Stage B selects tagged-pointer NBLFQ only as a contention extension. Stage C isolates robustness factors. Numeric hardware behavior, fitted effects, and recommendations remain unmeasured.
+
+## Dissertation revision, 6 December 2026 — queue comparators
+
+| Source and locator | Evidence used in dissertation Tables 1–2 |
+|---|---|
+| [BatchQueue](https://doi.org/10.1109/SBAC-PAD.2010.34), §3, Figs. 6–7; [Morrison and Afek](https://doi.org/10.1145/2442516.2442527), Figs. 6–8 | BatchQueue varies L2 sharing. LCRQ compares single-processor and four-processor placements and reports the CDF of individual operation latency. |
+| [Michael and Scott](https://doi.org/10.1145/248052.248106), §2, Fig. 1, E1/D19; [Maffione, Lettieri and Rizzo](https://doi.org/10.1002/spe.2675), §§5.1–5.3, Figs. 20–21 | Michael–Scott returns old dummy nodes to a free list. Maffione et al. compare embedded and indirect payloads and infer mean closed-loop round-trip time from transaction rate. Same-socket and cross-socket setups use different machines. |
+| [Kappes and Anastasiadis](https://doi.org/10.1145/3565514), §§7.2.4–7.2.7, Figs. 8–10; [Augur publisher abstract](https://api.crossref.org/works/10.1145/3762997) | RCQ measures operation, wait and task tails under closed and worker-rate-imbalanced workloads. Augur's abstract supports semantic node correlations, speedup and metadata storage. Unverified evaluation dimensions are marked unknown. |

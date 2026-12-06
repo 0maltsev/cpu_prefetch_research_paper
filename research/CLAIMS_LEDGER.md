@@ -65,3 +65,7 @@ The manuscript's exact-contrast tables and Section 10.3 of `EXPERIMENT_IMPLEMENT
 ## Audit rule for later phases
 
 Every empirical claim must receive a new ledger row naming run IDs or an immutable data snapshot, analysis version, estimand, adjusted uncertainty interval, multiplicity family, exclusions, and applicable factor region before it enters Results or Conclusions.
+
+## Dissertation revision, 6 December 2026 — prior-work scope
+
+The comparative claim concerns scheduled-arrival-to-consumer-completion tails under crossed queue and prefetch conditions. Earlier work already tests cache-sharing placement (BatchQueue), operation-latency distributions across processors (LCRQ), and cache-sensitive SPSC round-trip latency (Maffione et al.). RCQ supplies the item-transfer tail comparator. The Michael–Scott row acknowledges safe free-list reuse under the original assumptions. These statements apply to the dissertation comparison tables; the source locators are in the dissertation update to the evidence matrix. Bibliographic corrections put B-Queue in volume 41, issue 1, and preserve the capitalization of Intel Nehalem.

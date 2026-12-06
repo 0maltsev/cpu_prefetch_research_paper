@@ -4,6 +4,8 @@
 
 Added a separate dissertation entry point with an empirical abstract, a revised introduction, two results tables, a capture-level figure, and a discussion of loss, clock uncertainty, tail precision and placement. The original protocol PDF keeps its recorded identity. [Verification and source records](research/D532_DISSERTATION_EVIDENCE.md).
 
+The peer-review revision adds the executed hardware and load settings, corrects the interpretation of queue timing and the proposed one-sided bootstrap, and compares reversal magnitudes with the research margin. The companion archive includes the data, source and checks needed to reproduce the published summaries offline. Dissertation-specific copies of the shared chapters and bibliography preserve the historical protocol edition. [Evidence index](research/D532_DISSERTATION_EVIDENCE.md) · [Prospective proposal](handoff/PROPOSED-PROSPECTIVE-METHODS-v1.md).
+
 ## Pre-edit inspection record
 
 - Repository instruction found and read: `AGENT.md` (623 lines). No `AGENTS.md` exists.

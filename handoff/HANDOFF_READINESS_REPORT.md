@@ -4,6 +4,8 @@
 
 The separate [dissertation edition](../paper/dissertation.pdf) reports exploratory D532 outcomes under the later implementation amendments. The readiness assessment below belongs to the pre-experiment handoff. [Source and verification record](../research/D532_DISSERTATION_EVIDENCE.md).
 
+The peer-review revision of the dissertation reports the [prospective methods proposal](PROPOSED-PROSPECTIVE-METHODS-v1.md). Confirmatory use depends on adoption of its exact version, verification of the signed upper-bound and sealing rules, and the queue refinement proof. The D532 descriptive release remains independently reproducible from its recorded summaries.
+
 Protocol version: **`2.0.0-pre.1`**  
 Assessment date: **2026-08-17**  
 Repository verdict: **`READY_FOR_IMPLEMENTATION`**  
