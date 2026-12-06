@@ -1,5 +1,9 @@
 # Handoff Readiness Report
 
+## Publication update, 6 December 2026
+
+The separate [dissertation edition](../paper/dissertation.pdf) reports exploratory D532 outcomes under the later implementation amendments. The readiness assessment below belongs to the pre-experiment handoff. [Source and verification record](../research/D532_DISSERTATION_EVIDENCE.md).
+
 Protocol version: **`2.0.0-pre.1`**  
 Assessment date: **2026-08-17**  
 Repository verdict: **`READY_FOR_IMPLEMENTATION`**  

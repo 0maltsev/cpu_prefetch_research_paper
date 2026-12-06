@@ -1,5 +1,9 @@
 # Claims Ledger
 
+## Dissertation findings, 6 December 2026
+
+Within this exploratory dataset, 78 of 183 matched comparisons reversed direction. The largest observed p99.9 occurred in a zero-loss capture. All 354 primary effective counts were below 200,000. These descriptive claims use the [D532 measurements](D532_DISSERTATION_EVIDENCE.md). Formal treatment effects and a validated selection rule remain open. The ledger below records the original protocol claims.
+
 Status values are **ready**, **hypothesis**, **design choice**, **blocked**, and **deferred**.
 
 | ID | Material claim | Evidence | Qualification | Status |

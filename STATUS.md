@@ -1,5 +1,9 @@
 # Status
 
+## Dissertation edition, 6 December 2026
+
+The [dissertation](paper/dissertation.pdf) now includes two empirical sections based on the verified D532 prefix. Coverage was 180/180 and 174/180. All 354 effective counts fell below the primary threshold. Confirmatory inference and policy selection remain unresolved. The handoff state below applies to the original protocol edition.
+
 ## Overall state
 
 **Protocol `2.0.0-pre.1` is `READY_FOR_IMPLEMENTATION` in a separate coding repository; it is not ready for pilot or confirmatory execution.** This is a major prerelease revision because the normative primary-data model, physical-stream envelope, lifecycle, join, schedule, block, and access records are incompatible with `1.x`. The registered title, RQ1--RQ3, two-object mandatory Stage A core, five Stage A packages, seven H1 contrasts, twenty H2 contrasts, scientific estimands, and strict confirmatory zero-loss rule are unchanged. The superseded `1.0.0-pre.1` hashes and the append-only amendment are preserved in `handoff/PROTOCOL_VERSION.md` and `handoff/AMENDMENTS.md`.

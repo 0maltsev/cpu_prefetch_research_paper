@@ -1,5 +1,9 @@
 # Evidence Matrix
 
+## Dissertation evidence, 6 December 2026
+
+D532 supplies measured evidence for the exploratory edition. Run-level observations support the loss and latency statements. Matched ratios support the direction and placement summaries. The final receipt and clock records support the reported scope and limits. [Evidence index](D532_DISSERTATION_EVIDENCE.md). The matrix below describes the original protocol.
+
 Locations refer to records in `CORPUS_INDEX.md`; external IDs E01–E08 are defined there. Hypothesis rows use prior work to motivate a test, not to assert an unmeasured result.
 
 | ID | Claim or planned argument | Source and precise location | Applicability limit | Treatment |

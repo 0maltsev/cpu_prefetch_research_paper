@@ -1,5 +1,9 @@
 # Revision Notes
 
+## Dissertation continuation, 6 December 2026
+
+Added a separate dissertation entry point with an empirical abstract, a revised introduction, two results tables, a capture-level figure, and a discussion of loss, clock uncertainty, tail precision and placement. The original protocol PDF keeps its recorded identity. [Verification and source records](research/D532_DISSERTATION_EVIDENCE.md).
+
 ## Pre-edit inspection record
 
 - Repository instruction found and read: `AGENT.md` (623 lines). No `AGENTS.md` exists.

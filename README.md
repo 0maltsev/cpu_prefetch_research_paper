@@ -1,5 +1,9 @@
 # Prefetching and Tail Latency in Lock-Free Inter-Core Queues
 
+## Dissertation edition
+
+The English-language dissertation continues the protocol with the D532 exploratory results. Sections 7 and 8 report the retained measurements, paired prefetch comparisons and limits on inference. [Dissertation PDF](paper/dissertation.pdf) · [LaTeX source](paper/dissertation.tex) · [Evidence index](research/D532_DISSERTATION_EVIDENCE.md). Build this edition from `paper/` with the sequence below, using `dissertation` as the job name. The original protocol edition and its handoff are described below.
+
 This repository contains the English-language pre-experiment research paper and the authoritative, non-executable protocol handoff for:
 
 > *Prefetching and Tail Latency in Lock-Free Inter-Core Queues: Effects of Access Pattern, Placement, and Offered Load*

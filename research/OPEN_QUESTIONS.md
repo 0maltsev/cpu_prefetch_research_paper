@@ -1,5 +1,9 @@
 # Open Questions
 
+## Questions after the exploratory measurements
+
+The cause of the 2,746.26 µs p99.9 at ordinal 314 and the loss mechanism at ordinal 353 remain unidentified. Can the placement pattern persist in complete blocks with adequate effective counts and qualified clock precision? Can sealed validation establish a policy rule? [D532 evidence](D532_DISSERTATION_EVIDENCE.md). The following register belongs to the original handoff.
+
 The repository is structurally ready to hand to an implementation repository, but it is not ready for pilot or confirmatory execution. The questions below require implementation, platform, pilot, budget, or author evidence. None may be resolved from confirmatory treatment outcomes.
 
 ## Before implementation architecture is finalized
