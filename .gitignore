@@ -1,0 +1,29 @@
+.DS_Store
+__MACOSX/
+
+# Ordinary LaTeX intermediates (the final paper/main.pdf is retained)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.nav
+*.out
+*.snm
+*.synctex.gz
+*.toc
+
+# Temporary page renders and text extractions
+rendered-pages/
+paper/rendered-pages/
+*.pdf.txt
+
+# Editor and temporary files
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
